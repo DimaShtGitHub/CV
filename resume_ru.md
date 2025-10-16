@@ -10,7 +10,7 @@
 - Город: Москва
 
 Технологии
-- Core: TypeScript, JavaScript (ES6+), React, Redux Toolkit/RTK Query, RHF, Vue 3, Pinia
+- Core: TypeScript, JavaScript (ES6+), React, Redux, Mobx, Toolkit/RTK Query, RHF, Vue 3, Pinia
 - Tooling: AI Agents(Cursor), Vite/Webpack, ESLint/Prettier, Git, GitHub Actions, Storybook
 - Тесты: Jest, RTL, Storybook, Loki
 - Другое: i18n, адаптивная вёрстка, WebSockets, Node.js, Express, PostgreSQL, Sequelize
@@ -33,18 +33,12 @@ Notamedia Global / ООО «Аргамак» — Frontend Developer (Vue/TS)
 - Стек: Vue 3, Pinia, TS/JS, Webpack.
 
 ABC Apps — Frontend Developer (React)
-2022 — 2023
+2021 — 2023
 - Фильтрация и поиск, календарь с диапазоном, пагинация.
 - Формы на React Hook Form; модальные интерфейсы; REST API.
+- Покрытие тестами проекта на 70%
+- Оптимизация производительности
 - Стек: React, RHF, Redux (Thunk/Toolkit), Axios, Router.
-
-KingStore — Fullstack JS (React/Node)
-2021 — 2022
-- Инициализация фронт/бэк; REST API на Express; PostgreSQL.
-
-Freelance — EnglishYoung — Fullstack JS (React/Node)
-2021 — 2022
-- Компоненты с игровой логикой; сервер на Node.js/Express.
 
 Языки
 - Русский — родной, English — [A1]
